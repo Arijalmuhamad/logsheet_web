@@ -1,0 +1,10 @@
+//jalan pertama
+docker buildx build --platform linux/arm64 -f Dockerfile -t arijal03/logsheet_app:0.0.1 --load .
+
+//jalan kedua
+docker run -p <PORT COMPUTER>:<PORT EXPOSEAN> --env-file <ENV FILE> <IMAGE>
+contoh : docker run -p 8080:80 --env-file docker/.env username/test_docker
+docker run -p 8000:80 --env-file .env.prod arijal03/logsheet_app:0.0.1
+
+//push ke docker hub
+docker push arijal03/logsheet_app:0.0.1
